@@ -1,0 +1,73 @@
+# RareFish Configuration
+#
+# rare-catch-chance: base chance (0.0 - 1.0) that a fishing catch rolls
+# on the rare-fish table instead of giving a normal vanilla item.
+# Rod upgrades add to this chance per player (see rod-upgrade-bonus).
+rare-catch-chance: 0.15
+rod-upgrade-bonus-per-level: 0.03
+max-rod-level: 10
+rod-upgrade-cost-per-level: 250
+
+# Reel minigame tuning. Every bite starts this minigame — hold shift/sneak
+# to climb toward the moving target zone, let go and gravity pulls you down.
+# Stay in the zone to fill progress; drift out and it drains.
+minigame:
+  climb-rate: 0.045     # how fast holding shift raises your marker per tick
+  fall-rate: 0.035      # how fast gravity lowers your marker per tick
+  fill-rate: 0.018      # progress gained per tick while inside the zone
+  drain-rate: 0.012     # progress lost per tick while outside the zone
+  timeout-seconds: 12   # fish escapes automatically if not caught in time
+
+# Fish list. weight = relative chance within the rare table (higher = more common).
+# value = sell price in currency via /fishsell (requires Vault + an economy plugin).
+fish:
+  - id: minnow
+    display-name: "&fMinnow"
+    rarity: COMMON
+    weight: 100
+    value: 5
+  - id: bluegill
+    display-name: "&aBluegill"
+    rarity: COMMON
+    weight: 90
+    value: 8
+  - id: catfish
+    display-name: "&2Catfish"
+    rarity: UNCOMMON
+    weight: 50
+    value: 20
+  - id: rainbow-trout
+    display-name: "&bRainbow Trout"
+    rarity: UNCOMMON
+    weight: 40
+    value: 30
+  - id: swordfish
+    display-name: "&3Swordfish"
+    rarity: RARE
+    weight: 15
+    value: 100
+  - id: golden-koi
+    display-name: "&6Golden Koi"
+    rarity: RARE
+    weight: 10
+    value: 150
+  - id: electric-eel
+    display-name: "&eElectric Eel"
+    rarity: EPIC
+    weight: 5
+    value: 400
+  - id: abyssal-anglerfish
+    display-name: "&5Abyssal Anglerfish"
+    rarity: EPIC
+    weight: 3
+    value: 600
+  - id: leviathan-scale-shark
+    display-name: "&4Leviathan Scale Shark"
+    rarity: LEGENDARY
+    weight: 1
+    value: 1500
+  - id: prismatic-dragonfish
+    display-name: "&dPrismatic Dragonfish"
+    rarity: MYTHIC
+    weight: 0.2
+    value: 5000

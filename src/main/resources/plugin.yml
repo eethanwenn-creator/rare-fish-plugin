@@ -1,0 +1,30 @@
+name: RareFish
+version: '1.0.0'
+main: com.rarefish.plugin.RareFishPlugin
+api-version: '1.20'
+author: YourName
+description: A rare-fish catching plugin with rarity tiers, a Fishdex, leaderboards, tournaments, and economy integration.
+softdepend: [Vault]
+
+commands:
+  fishdex:
+    description: View your caught-fish collection.
+    usage: /fishdex [player]
+  fishtop:
+    description: View the fish-catching leaderboard.
+    usage: /fishtop
+  fishsell:
+    description: Sell all fish in your inventory for money.
+    usage: /fishsell
+  fishtournament:
+    description: Manage or view fishing tournaments.
+    usage: /fishtournament <start|stop|info>
+    permission: rarefish.tournament.manage
+  rodupgrade:
+    description: Upgrade your fishing rod's rare-catch chance.
+    usage: /rodupgrade
+
+permissions:
+  rarefish.tournament.manage:
+    description: Allows starting/stopping fishing tournaments.
+    default: op
